@@ -1,6 +1,9 @@
 # final-version-of-the-code
 import java.util.Scanner;
 
+
+The purpose of the code is that after entering the height (h) into the console, a figure (triangle) with the height that was entered into the console is displayed
+
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
